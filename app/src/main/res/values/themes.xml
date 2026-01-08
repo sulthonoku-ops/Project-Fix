@@ -1,0 +1,11 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <style name="Base.Theme.ProjectFix" parent="Theme.Material3.Light.NoActionBar">
+        <item name="colorPrimary">#4FACFE</item>
+        <item name="colorOnPrimary">#FFFFFF</item>
+
+        <item name="colorSurface">#FFFFFF</item>
+        <item name="android:windowBackground">#F0F4F8</item>
+    </style>
+
+    <style name="Theme.ProjectFix" parent="Base.Theme.ProjectFix" />
+</resources>
